@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://starlight480.github.io/tasala-salon-mockup/sitemap.xml
